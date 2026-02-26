@@ -1,0 +1,13 @@
+{
+  "name": "greeting-application",
+  "version": "1.0.0",
+  "description": "A modern greeting web application with animations",
+  "main": "app.js",
+  "scripts": {
+    "start": "npx http-server -p 3000 -o",
+    "test": "npx http-server -p 3000 -o test.html"
+  },
+  "keywords": ["greeting", "animation", "confetti", "web-app"],
+  "author": "",
+  "license": "MIT"
+}
